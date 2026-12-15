@@ -1,0 +1,9 @@
+onnxruntime
+opencv-python
+numpy
+pandas
+pyarrow
+matplotlib
+notebook
+ipykernel
+psutil

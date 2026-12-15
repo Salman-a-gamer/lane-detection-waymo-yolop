@@ -1,0 +1,9 @@
+Metric,Value
+Frames processed,30
+Lane detected in (% frames),100.0
+Mean center offset (cm),11.69
+Mean abs center offset (cm),14.25
+Median curve radius (m),2095.4
+Avg vehicles per frame,7.67
+Avg time per frame (ms),350.9
+Approx. FPS on this computer,2.85

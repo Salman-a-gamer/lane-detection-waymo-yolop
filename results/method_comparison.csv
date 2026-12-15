@@ -1,0 +1,4 @@
+Metric,YOLOP,Classical
+Lane detected in (% frames),100.0,93.3
+Mean abs center offset (cm),14.25,124.17
+Avg time per frame (ms),350.9,127.4
