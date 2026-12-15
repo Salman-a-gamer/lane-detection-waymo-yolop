@@ -79,7 +79,7 @@ These are numbers from the YOLOP paper, not measured on Waymo.
 ### 1. Install
 
 ```bash
-git clone https://github.com/<your-username>/lane-detection-waymo-yolop.git
+git clone https://github.com/Salman-a-gamer/lane-detection-waymo-yolop.git
 cd lane-detection-waymo-yolop
 python -m venv .venv
 .venv\Scripts\activate          # Windows   (Linux/macOS: source .venv/bin/activate)
